@@ -1,0 +1,14 @@
+README.md
+pyproject.toml
+src/aero/__init__.py
+src/aero/app.py
+src/aero/commands.py
+src/aero/config.py
+src/aero/logging_utils.py
+src/aero/model.py
+src/aero.egg-info/PKG-INFO
+src/aero.egg-info/SOURCES.txt
+src/aero.egg-info/dependency_links.txt
+src/aero.egg-info/entry_points.txt
+src/aero.egg-info/requires.txt
+src/aero.egg-info/top_level.txt

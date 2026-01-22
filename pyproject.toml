@@ -1,0 +1,38 @@
+[project]
+name = "aero"
+version = "0.1.0"
+description = "Terminal chat UI for AirLLM"
+requires-python = ">=3.10,<3.13"
+license = { text = "Apache-2.0" }
+authors = [
+  { name = "Aero Contributors" }
+]
+dependencies = [
+  "airllm>=2.10.0",
+  "hf-xet>=1.0.0",
+  "optimum==1.17.0",
+  "rich>=13.7.1",
+  "textual>=0.79.0",
+  "toml>=0.10.2",
+  "torch==2.4.1+cu121",
+  "torchvision==0.19.1+cu121",
+  "torchaudio==2.4.1+cu121",
+  "transformers==4.45.0",
+]
+
+[project.scripts]
+aero = "aero.app:run"
+
+[tool.uv]
+package = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cu121" }
+torchvision = { index = "pytorch-cu121" }
+torchaudio = { index = "pytorch-cu121" }
+
+[[tool.uv.index]]
+name = "pytorch-cu121"
+url = "https://download.pytorch.org/whl/cu121"
+explicit = true
+

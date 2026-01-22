@@ -1,0 +1,17 @@
+Metadata-Version: 2.4
+Name: aero
+Version: 0.1.0
+Summary: Terminal chat UI for AirLLM
+Author: Aero Contributors
+License: Apache-2.0
+Requires-Python: <3.13,>=3.10
+Requires-Dist: airllm>=2.10.0
+Requires-Dist: hf-xet>=1.0.0
+Requires-Dist: optimum==1.17.0
+Requires-Dist: rich>=13.7.1
+Requires-Dist: textual>=0.79.0
+Requires-Dist: toml>=0.10.2
+Requires-Dist: torch==2.4.1+cu121
+Requires-Dist: torchvision==0.19.1+cu121
+Requires-Dist: torchaudio==2.4.1+cu121
+Requires-Dist: transformers==4.45.0
